@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+
+class Program
+{
+    static void Main()
+    {
+        Stack<char> pila = new Stack<char>();
+        string joed = Console.ReadLine();
+        int can = joed.Length;
+
+        for (int i = 0; i < can; i++)
+            pila.Push(joed[i]);
+        Console.WriteLine($"{joed}");
+
+        Console.WriteLine("Elementos en la pila:");
+        foreach(char joe in pila)
+            Console.WriteLine(joe);
+
+
+    }
+}
